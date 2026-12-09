@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="64" viewBox="0 0 900 64">
+<rect x="0" y="10" width="48" height="36" rx="8" fill="#00A2FF"/>
+<text x="24" y="35" font-family="'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif" font-size="18" font-weight="bold" fill="#032B5E" text-anchor="middle" letter-spacing="0">06</text>
+<text x="62" y="37" font-family="'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="2">CONTATO</text>
+<rect x="0" y="56" width="900" height="3" rx="1.5" fill="#1C5FA8"/>
+<rect x="0" y="56" width="140" height="3" rx="1.5" fill="#00A2FF"/>
+<circle cx="892" cy="57.5" r="6" fill="#032B5E" stroke="#00A2FF" stroke-width="3"/>
+</svg>

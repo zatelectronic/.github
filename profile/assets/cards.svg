@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="190" viewBox="0 0 900 190">
+<rect x="1.0" y="1" width="211.0" height="188" rx="12" fill="#032B5E" stroke="#1C5FA8" stroke-width="2"/>
+<rect x="20.0" y="22" width="60" height="32" rx="6" fill="#00A2FF"/>
+<text x="50.0" y="44" font-family="'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif" font-size="15" font-weight="bold" fill="#032B5E" text-anchor="middle" letter-spacing="1">PCB</text>
+<text x="20.0" y="92" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Projeto de PCB</text>
+<text x="20.0" y="124" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">Esquemático, layout</text>
+<text x="20.0" y="148" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">e stackup em KiCad</text>
+<rect x="230.0" y="1" width="211.0" height="188" rx="12" fill="#032B5E" stroke="#1C5FA8" stroke-width="2"/>
+<rect x="249.0" y="22" width="60" height="32" rx="6" fill="#00A2FF"/>
+<text x="279.0" y="44" font-family="'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif" font-size="15" font-weight="bold" fill="#032B5E" text-anchor="middle" letter-spacing="1">FW</text>
+<text x="249.0" y="92" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Firmware</text>
+<text x="249.0" y="124" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">ESP32, STM32, PIC,</text>
+<text x="249.0" y="148" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">Arduino e RP2040</text>
+<rect x="459.0" y="1" width="211.0" height="188" rx="12" fill="#032B5E" stroke="#1C5FA8" stroke-width="2"/>
+<rect x="478.0" y="22" width="60" height="32" rx="6" fill="#00A2FF"/>
+<text x="508.0" y="44" font-family="'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif" font-size="15" font-weight="bold" fill="#032B5E" text-anchor="middle" letter-spacing="1">IoT</text>
+<text x="478.0" y="92" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0">IoT &amp; Automação</text>
+<text x="478.0" y="124" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">Wi-Fi, BLE, MQTT,</text>
+<text x="478.0" y="148" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">OTA e dashboards</text>
+<rect x="688.0" y="1" width="211.0" height="188" rx="12" fill="#032B5E" stroke="#1C5FA8" stroke-width="2"/>
+<rect x="707.0" y="22" width="60" height="32" rx="6" fill="#00A2FF"/>
+<text x="737.0" y="44" font-family="'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif" font-size="15" font-weight="bold" fill="#032B5E" text-anchor="middle" letter-spacing="1">LAB</text>
+<text x="707.0" y="92" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Protótipo &amp; Testes</text>
+<text x="707.0" y="124" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">Montagem, depuração</text>
+<text x="707.0" y="148" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">e validação em bancada</text>
+</svg>

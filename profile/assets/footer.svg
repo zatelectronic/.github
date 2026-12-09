@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70">
-
-<rect x="1" y="1" width="898" height="68" rx="12" fill="#0D1117" stroke="#30363D"/>
-<text x="450.0" y="32" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#E6EDF3" text-anchor="middle" letter-spacing="4">ZAT ELECTRONIC</text>
-<text x="450.0" y="54" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#8B949E" text-anchor="middle" letter-spacing="0">Kenneth Pereira Aguiar Tecnologia · contato@zatelectronic.com.br</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="76" viewBox="0 0 900 76">
+<rect x="1" y="1" width="898" height="74" rx="12" fill="#021C40" stroke="#1C5FA8" stroke-width="2"/>
+<path d="M1 14 H51 L73 36" stroke="#1C5FA8" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="78" cy="41" r="7" fill="#021C40" stroke="#00A2FF" stroke-width="3"/>
+<path d="M899 14 H849 L827 36" stroke="#1C5FA8" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="822" cy="41" r="7" fill="#021C40" stroke="#00A2FF" stroke-width="3"/>
+<text x="450.0" y="34" font-family="'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="4">ZAT ELECTRONIC</text>
+<text x="450.0" y="58" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#8CCBF2" text-anchor="middle" letter-spacing="0">Kenneth Pereira Aguiar Tecnologia · contato@zatelectronic.com.br</text>
 </svg>
