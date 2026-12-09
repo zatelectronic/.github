@@ -1,167 +1,148 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/logo.png" width="300" alt="Logo Zatelectronic" />
-</p>
+<!-- ==============================================================
+     README de perfil — github.com/zatelectronic (organização)
+     Zat Electronic · Kenneth Pereira Aguiar Tecnologia
+     Imagens SVG geradas por tools/gerar_svgs.py (não editar à mão)
+     ============================================================== -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&multiline=true&height=60&lines=Engenheiro+Eletr%C3%B4nico+%26;Desenvolvedor+de+Firmware" alt="Typing SVG" />
-</p>
+<div align="center">
 
-<h1 align="center">Olá 👋, eu sou Kenneth Zat</h1>
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/logo.png" width="260" alt="Logo Zat Electronic"/>
 
-<p align="center">
-  ⚡ <b>Engenheiro Eletrônico & Desenvolvedor de Firmware</b>
-</p>
+<br/><br/>
 
-<p align="center">
-  <img src="https://flagcdn.com/24x18/br.png" alt="Brasil" /> Brasil · Osasco, SP
-</p>
+<a href="https://zatelectronic.github.io"><img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/header.svg" width="100%" alt="Zat Electronic — Hardware, Firmware, IoT e Automação — Do esquemático ao firmware, damos vida à placa — Osasco, SP, Brasil"/></a>
 
-<p align="center">
-  Projeto <b>placas de circuito impresso</b> e desenvolvo o <b>firmware</b> que roda nelas.<br/>
-  Apaixonado por transformar ideias em hardware real — do esquemático ao produto final.
-</p>
+<br/><br/>
 
----
+<a href="https://zatelectronic.github.io"><img src="https://img.shields.io/badge/SITE-ZATELECTRONIC.GITHUB.IO-00BFFF?style=for-the-badge&labelColor=161B22" alt="Site"/></a>
+<a href="mailto:contato@zatelectronic.com.br"><img src="https://img.shields.io/badge/E--MAIL-CONTATO-00BFFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161B22" alt="E-mail"/></a>
+<a href="https://wa.me/5511968882001"><img src="https://img.shields.io/badge/WHATSAPP-CONTATO-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=161B22" alt="WhatsApp"/></a>
 
-## 🌐 Onde me encontrar
+</div>
 
-<p align="center">
-  <a href="https://github.com/zatelectronic">
-    <img src="https://img.shields.io/badge/GitHub-ZATELECTRONIC-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/kennethzat/">
-    <img src="https://img.shields.io/badge/LinkedIn-KENNETH%20ZAT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/zatelectronic/">
-    <img src="https://img.shields.io/badge/Instagram-@ZATELECTRONIC-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://www.youtube.com/@kennethzat">
-    <img src="https://img.shields.io/badge/YouTube-KENNETH%20ZAT-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-  <a href="https://wa.me/5511968882001">
-    <img src="https://img.shields.io/badge/WhatsApp-CONTATO-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
-</p>
+<br/>
 
----
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-sobre.svg" width="100%" alt="01 · Sobre a Zat Electronic"/>
 
-## 🧠 O que eu faço
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/sobre.svg" width="100%" alt="A Zat Electronic desenvolve soluções completas em eletrônica: projeto de placas de circuito impresso, firmware embarcado e integração entre hardware e software, da ideia ao protótipo testado. Atuamos com IoT, automação, instrumentação e IA aplicada à engenharia, e mantemos projetos open source de placas, shields, módulos e firmware."/>
 
-- ⚡ Projeto de PCB — do esquemático ao layout final
-- 🔌 Desenvolvimento de firmware para as placas que projeto
-- ⚙️ Integração completa entre hardware e software embarcado
-- 🛠️ Prototipagem e testes com Arduino, ESP32, STM32 e Raspberry Pi.
+<br/>
 
----
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-servicos.svg" width="100%" alt="02 · Serviços"/>
 
-## 🎓 Formação
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/servicos.svg" width="100%" alt="Projeto de PCB, firmware embarcado, IoT e automação, prototipagem e testes"/>
 
-<p align="center">
+<br/>
 
-| 🏛️ Universidade | 📘 Curso | 📅 Período |
-|:---:|:---:|:---:|
-| <img src="https://flagcdn.com/20x15/br.png" /> Universidade Paulista — UNIP | Engenharia Eletrônica | 2017 — 2021 |
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-projetos.svg" width="100%" alt="03 · Projetos open source"/>
 
-</p>
+### 🧩 Placas de desenvolvimento
 
----
+| Projeto | Descrição |
+|---|---|
+| [**ZATINO_SMD_V2**](https://github.com/zatelectronic/ZATINO_SMD_V2) | Arduino standalone — versão SMD |
+| [**ZATINO_PTH_V2**](https://github.com/zatelectronic/ZATINO_PTH_V2) | Arduino standalone — versão PTH |
+| [**DEVKIT_V1_PIC18F4550**](https://github.com/zatelectronic/DEVKIT_V1_PIC18F4550) | Kit de desenvolvimento com PIC18F4550 |
 
-## 🛠️ Tecnologias & Ferramentas
+### 🔌 Adaptadores e shields
 
-### ⚡ Design de Hardware
+| Projeto | Descrição |
+|---|---|
+| [**ESP32_DEVKIT_V1_PROTOBOARD_90**](https://github.com/zatelectronic/ESP32_DEVKIT_V1_PROTOBOARD_90) | Adaptador 90° para protoboard — ESP32 DevKit V1 |
+| [**ESP32_S3_DEVKITC_PROTOBOARD_90**](https://github.com/zatelectronic/ESP32_S3_DEVKITC_PROTOBOARD_90) | Adaptador 90° para protoboard — ESP32-S3 DevKitC |
+| [**PICO_RP2040_PROTOBOARD_90**](https://github.com/zatelectronic/PICO_RP2040_PROTOBOARD_90) | Adaptador 90° para protoboard — Raspberry Pi Pico |
+| [**SHIELD_ESP32_TERMINAL_BLOCK**](https://github.com/zatelectronic/SHIELD_ESP32_TERMINAL_BLOCK) | Shield com bornes para ESP32 |
+| [**SHIELD_PICO_TERMINAL_BLOCK**](https://github.com/zatelectronic/SHIELD_PICO_TERMINAL_BLOCK) | Shield com bornes para Raspberry Pi Pico |
+| [**MULTIFUNCTION_SHIELD_V1**](https://github.com/zatelectronic/MULTIFUNCTION_SHIELD_V1) | Shield multifunção |
 
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
-![Altium Designer](https://img.shields.io/badge/Altium_Designer-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white)
-![Autodesk Eagle](https://img.shields.io/badge/Autodesk_Eagle-0696D7?style=for-the-badge&logo=autodesk&logoColor=white)
+### ⚙️ Módulos
 
-### 🖥️ IDEs & Ambientes de Desenvolvimento
+| Projeto | Descrição |
+|---|---|
+| [**POWER_BOARD_5V**](https://github.com/zatelectronic/POWER_BOARD_5V) | Placa de alimentação 5 V |
+| [**POWER_BOARD_SERIAL_MAX3232**](https://github.com/zatelectronic/POWER_BOARD_SERIAL_MAX3232) | Alimentação + serial RS232 (MAX3232) |
+| [**MODULE_RELAY_PTH**](https://github.com/zatelectronic/MODULE_RELAY_PTH) | Módulo de relé — versão PTH |
+| [**MODULE_RELAY_SMD**](https://github.com/zatelectronic/MODULE_RELAY_SMD) | Módulo de relé — versão SMD |
+| [**FTDI232_COM_CTS**](https://github.com/zatelectronic/FTDI232_COM_CTS) | Adaptador USB-serial FTDI232 com CTS |
+| [**FTDI232_COM_RTS**](https://github.com/zatelectronic/FTDI232_COM_RTS) | Adaptador USB-serial FTDI232 com RTS |
+| [**FITA_DE_LED_WS2814A**](https://github.com/zatelectronic/FITA_DE_LED_WS2814A) | Fita de LED endereçável WS2814A |
 
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white)
-![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![MPLAB IDE](https://img.shields.io/badge/MPLAB_IDE-CC0000?style=for-the-badge)
-![STM32CubeIDE](https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-
-### 💻 Plataformas & Hardware
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![Microchip PIC](https://img.shields.io/badge/Microchip_PIC-CC0000?style=for-the-badge)
-
-### 📝 Linguagens de Programação
-
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### 🛠️ Ferramentas Gerais & Sistemas Operacionais
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
----
-
-## 📦 Projetos em Destaque
+### 💾 Firmware e software
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [**ZATINO V2 SMD**](https://github.com/zatelectronic/ZATINO_SMD_V2) | Arduino StandAlone SMD | Arduino, C++ |
-| [**Projeto 2**](https://github.com/zatelectronic/REPO-2) | Descrição do projeto 2 | — |
-| [**Projeto 3**](https://github.com/zatelectronic/REPO-3) | Descrição do projeto 3 | — |
-| [**Projeto 4**](https://github.com/zatelectronic/REPO-4) | Descrição do projeto 4 | — |
-| [**Projeto 5**](https://github.com/zatelectronic/REPO-5) | Descrição do projeto 5 | — |
+| [**ZATKEY**](https://github.com/zatelectronic/ZATKEY) | Família ZATKEY — aplicação | Python |
+| [**ZATKEY_ESP32_C3_SUPERMINI**](https://github.com/zatelectronic/ZATKEY_ESP32_C3_SUPERMINI) | Firmware ZATKEY — ESP32-C3 SuperMini | C |
+| [**ZATKEY_ESP32_S3_N16R8**](https://github.com/zatelectronic/ZATKEY_ESP32_S3_N16R8) | Firmware ZATKEY — ESP32-S3 N16R8 | C |
+| [**ZATKEY_ESP32_WROOM32D**](https://github.com/zatelectronic/ZATKEY_ESP32_WROOM32D) | Firmware ZATKEY — ESP32-WROOM-32D | C |
+| [**ESP32S3_WIFI_CONFIG_BLUE**](https://github.com/zatelectronic/ESP32S3_WIFI_CONFIG_BLUE) | Configuração de Wi-Fi no ESP32-S3 | C++ |
+| [**MONITOR-DEVKIT-ESP32S3**](https://github.com/zatelectronic/MONITOR-DEVKIT-ESP32S3) | Monitor para o DevKit ESP32-S3 | Python |
+| [**PyScope**](https://github.com/zatelectronic/PyScope) | PyScope | Python |
+| [**PICO**](https://github.com/zatelectronic/PICO) | Projetos com Raspberry Pi Pico | C++ |
+| [**PIC16F628A**](https://github.com/zatelectronic/PIC16F628A) | Projetos com PIC16F628A | C / Batch |
+| [**ZATRIX-V1**](https://github.com/zatelectronic/ZATRIX-V1) | ZATRIX V1 | HTML |
 
----
+### ✨ Projetos criativos com LED
 
-## 🖨️ Minhas PCBs
+| Projeto | Stack |
+|---|---|
+| [**ARVORE_DE_NATAL**](https://github.com/zatelectronic/ARVORE_DE_NATAL) · [**BORBOLETA**](https://github.com/zatelectronic/BORBOLETA) · [**EMICIDA**](https://github.com/zatelectronic/EMICIDA) · [**HELLO_KITTY**](https://github.com/zatelectronic/HELLO_KITTY) | C++ |
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/1.jpeg" width="220" style="border: 2px solid #00BFFF; border-radius: 8px; margin: 6px;" />
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/2.png" width="220" style="border: 2px solid #00BFFF; border-radius: 8px; margin: 6px;" />
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/3.jpeg" width="220" style="border: 2px solid #00BFFF; border-radius: 8px; margin: 6px;" />
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/4.jpeg" width="220" style="border: 2px solid #00BFFF; border-radius: 8px; margin: 6px;" />
-</p>
+<br/>
 
----
-
-## 📊 Atividade
-
-<p align="left">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/zatelectronic&query=$.followers&style=for-the-badge&labelColor=181717&color=30A3DC&label=Seguidores&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/zatelectronic&query=$.public_repos&style=for-the-badge&labelColor=181717&color=00BFFF&label=Reposit%C3%B3rios&logo=github&logoColor=white" />
-  <img src="https://komarev.com/ghpvc/?username=zatelectronic&style=for-the-badge&color=blueviolet&label=Visualiza%C3%A7%C3%B5es" />
-</p>
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-placas.svg" width="100%" alt="04 · Nossas placas"/>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zatelectronic/.github/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zatelectronic/.github/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/zatelectronic/.github/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/1.jpeg" width="200" alt="Placa 1"/>
+  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/2.png" width="200" alt="Placa 2"/>
+  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/3.jpeg" width="200" alt="Placa 3"/>
+  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/4.jpeg" width="200" alt="Placa 4"/>
+</p>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-tecnologias.svg" width="100%" alt="05 · Tecnologias"/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Altium_Designer-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Autodesk_Eagle-0696D7?style=for-the-badge&logo=autodesk&logoColor=white"/>
+  <br/>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microchip_PIC-CC0000?style=for-the-badge"/>
+  <br/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-contato.svg" width="100%" alt="06 · Contato"/>
+
+<p align="center">
+  <a href="https://zatelectronic.github.io"><img src="https://img.shields.io/badge/Site-zatelectronic.github.io-00BFFF?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=161B22"/></a>
+  <a href="mailto:contato@zatelectronic.com.br"><img src="https://img.shields.io/badge/E--mail-contato%40zatelectronic.com.br-00BFFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161B22"/></a>
+  <br/>
+  <a href="https://www.instagram.com/zatelectronic/"><img src="https://img.shields.io/badge/Instagram-@ZATELECTRONIC-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="https://www.youtube.com/@kennethzat"><img src="https://img.shields.io/badge/YouTube-@KENNETHZAT-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/kennethzat/"><img src="https://img.shields.io/badge/LinkedIn-Fundador-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://wa.me/5511968882001"><img src="https://img.shields.io/badge/WhatsApp-Contato-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
 </p>
 
 <p align="center">
-  <img width="700" src="https://streak-stats.demolab.com?user=kennethzat&theme=vision-friendly-dark&locale=pt_BR&date_format=j%20M%5B%20Y%5D&card_width=700&border_radius=10&cache_seconds=86400" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/zatelectronic&query=$.followers&style=for-the-badge&labelColor=161B22&color=00BFFF&label=Seguidores&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/zatelectronic&query=$.public_repos&style=for-the-badge&labelColor=161B22&color=00BFFF&label=Reposit%C3%B3rios&logo=github&logoColor=white"/>
+  <img src="https://komarev.com/ghpvc/?username=zatelectronic&style=for-the-badge&color=00BFFF&label=Visualiza%C3%A7%C3%B5es"/>
 </p>
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats-nine-ivory-55.vercel.app/api?username=kennethzat&show_icons=true&theme=vision-friendly-dark&count_private=true&locale=pt-br&cache_seconds=0&hide_rank=true" />
-  <img height="180" src="https://github-readme-stats-nine-ivory-55.vercel.app/api/top-langs/?username=kennethzat&layout=compact&theme=vision-friendly-dark&locale=pt-br&langs_count=6&exclude_repo=github-readme-stats&cache_seconds=0" />
-</p>
+<br/>
 
----
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/footer.svg" width="100%" alt="Zat Electronic — Kenneth Pereira Aguiar Tecnologia — contato@zatelectronic.com.br"/>
 
-## 🚀 Filosofia
-
-> _"Não basta projetar o hardware.  
-> Precisa dar vida a ele.  
-> Do esquemático ao firmware — esse é o caminho."_
-
----
-
-⭐ Se curtiu algum projeto, deixa uma estrela  
-🤝 Aberto a colaborações em projetos de hardware, PCB e firmware
+<p align="center"><sub>⭐ Gostou de algum projeto? Deixe uma estrela · 🤝 Aberto a parcerias em hardware, PCB e firmware</sub></p>
