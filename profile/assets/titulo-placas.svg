@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64">
+
+<rect width="900" height="64" fill="none"/>
+<text x="4" y="40" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="bold" fill="#00BFFF" text-anchor="start" letter-spacing="0">04</text>
+<text x="50" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#E6EDF3" text-anchor="start" letter-spacing="2">NOSSAS PLACAS</text>
+<rect x="0" y="54" width="900" height="2" fill="#30363D"/>
+<rect x="0" y="54" width="120" height="2" fill="#00BFFF"/>
+
+</svg>

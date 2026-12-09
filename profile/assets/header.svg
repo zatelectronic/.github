@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0077B6"/>
+    <stop offset="1" stop-color="#00BFFF"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="898" height="228" rx="14" fill="#0D1117" stroke="#30363D"/>
+<path d="M0 30 H60 L80 44 H110" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="110" cy="44" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M900 30 H840 L820 44 H790" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="790" cy="44" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M0 58 H72 L92 72 H122" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="122" cy="72" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M900 58 H828 L808 72 H778" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="778" cy="72" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M0 86 H84 L104 100 H134" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="134" cy="100" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M900 86 H816 L796 100 H766" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="766" cy="100" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M0 114 H60 L80 128 H110" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="110" cy="128" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M900 114 H840 L820 128 H790" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="790" cy="128" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M0 142 H72 L92 156 H122" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="122" cy="156" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M900 142 H828 L808 156 H778" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="778" cy="156" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M0 170 H84 L104 184 H134" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="134" cy="184" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M900 170 H816 L796 184 H766" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="766" cy="184" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M0 198 H60 L80 212 H110" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="110" cy="212" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M900 198 H840 L820 212 H790" stroke="#00BFFF" stroke-opacity="0.18" stroke-width="2" fill="none"/><circle cx="790" cy="212" r="4" fill="none" stroke="#00BFFF" stroke-opacity="0.35" stroke-width="2"/>
+<text x="450.0" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="bold" fill="#E6EDF3" text-anchor="middle" letter-spacing="6">ZAT ELECTRONIC</text>
+<rect x="290.0" y="104" width="320" height="4" rx="2" fill="url(#g)"/>
+<text x="450.0" y="142" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#00BFFF" text-anchor="middle" letter-spacing="0">Hardware · Firmware · IoT · Automação</text>
+<text x="450.0" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#8B949E" text-anchor="middle" letter-spacing="0">Do esquemático ao firmware — damos vida à placa.</text>
+<text x="450.0" y="208" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#8B949E" text-anchor="middle" letter-spacing="3">OSASCO · SP · BRASIL</text>
+
+</svg>
