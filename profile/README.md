@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" width="300" alt="Logo Zatelectronic" />
+  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/logo.png" width="300" alt="Logo Zatelectronic" />
 </p>
 
 <p align="center">
@@ -120,10 +120,10 @@
 ## 🖨️ Minhas PCBs
 
 <p align="center">
-  <img src="1.jpeg" width="220" style="border: 2px solid #00BFFF; border-radius: 8px; margin: 6px;" />
-  <img src="2.png" width="220" style="border: 2px solid #00BFFF; border-radius: 8px; margin: 6px;" />
-  <img src="3.jpeg" width="220" style="border: 2px solid #00BFFF; border-radius: 8px; margin: 6px;" />
-  <img src="4.jpeg" width="220" style="border: 2px solid #00BFFF; border-radius: 8px; margin: 6px;" />
+  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/1.jpeg" width="220" style="border: 2px solid #00BFFF; border-radius: 8px; margin: 6px;" />
+  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/2.png" width="220" style="border: 2px solid #00BFFF; border-radius: 8px; margin: 6px;" />
+  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/3.jpeg" width="220" style="border: 2px solid #00BFFF; border-radius: 8px; margin: 6px;" />
+  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/4.jpeg" width="220" style="border: 2px solid #00BFFF; border-radius: 8px; margin: 6px;" />
 </p>
 
 ---
@@ -138,19 +138,19 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zatelectronic/zatelectronic/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zatelectronic/zatelectronic/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/zatelectronic/zatelectronic/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zatelectronic/.github/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zatelectronic/.github/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/zatelectronic/.github/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
 <p align="center">
-  <img width="700" src="https://streak-stats.demolab.com?user=zatelectronic&theme=vision-friendly-dark&locale=pt_BR&date_format=j%20M%5B%20Y%5D&card_width=700&border_radius=10&cache_seconds=86400" />
+  <img width="700" src="https://streak-stats.demolab.com?user=kennethzat&theme=vision-friendly-dark&locale=pt_BR&date_format=j%20M%5B%20Y%5D&card_width=700&border_radius=10&cache_seconds=86400" />
 </p>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats-nine-ivory-55.vercel.app/api?username=zatelectronic&show_icons=true&theme=vision-friendly-dark&count_private=true&locale=pt-br&cache_seconds=0&hide_rank=true" />
-  <img height="180" src="https://github-readme-stats-nine-ivory-55.vercel.app/api/top-langs/?username=zatelectronic&layout=compact&theme=vision-friendly-dark&locale=pt-br&langs_count=6&exclude_repo=github-readme-stats&cache_seconds=0" />
+  <img height="180" src="https://github-readme-stats-nine-ivory-55.vercel.app/api?username=kennethzat&show_icons=true&theme=vision-friendly-dark&count_private=true&locale=pt-br&cache_seconds=0&hide_rank=true" />
+  <img height="180" src="https://github-readme-stats-nine-ivory-55.vercel.app/api/top-langs/?username=kennethzat&layout=compact&theme=vision-friendly-dark&locale=pt-br&langs_count=6&exclude_repo=github-readme-stats&cache_seconds=0" />
 </p>
 
 ---
