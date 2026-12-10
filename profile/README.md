@@ -100,36 +100,62 @@
 
 <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-tecnologias.svg" width="100%" alt="05 · Tecnologias"/>
 
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/cat-hardware.svg" width="100%" alt="Design de hardware"/>
+
 <p align="center">
-  <img src="https://cdn.simpleicons.org/kicad/314CB0" width="48" height="48" alt="KiCad" title="KiCad"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/icone-chip.svg" width="48" height="48" alt="Altium Designer" title="Altium Designer"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/autodesk/0696D7" width="48" height="48" alt="Autodesk Eagle" title="Autodesk Eagle"/>
-  <br/><br/>
-  <img src="https://cdn.simpleicons.org/espressif/E7352C" width="48" height="48" alt="ESP32" title="ESP32"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/stmicroelectronics/3CB4E6" width="48" height="48" alt="STM32" title="STM32"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="48" height="48" alt="Arduino" title="Arduino"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" width="48" height="48" alt="Raspberry Pi" title="Raspberry Pi"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/icone-chip.svg" width="48" height="48" alt="Microchip PIC" title="Microchip PIC"/>
-  <br/><br/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="48" height="48" alt="C" title="C"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++" title="C++"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python" title="Python"/>
-  <br/><br/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" title="VS Code"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/platformio/F5822A" width="48" height="48" alt="PlatformIO" title="PlatformIO"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48" height="48" alt="Git" title="Git"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="48" height="48" alt="Windows" title="Windows"/>
+  <img src="https://cdn.simpleicons.org/kicad/314CB0" width="52" height="52" alt="KiCad" title="KiCad"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/icone-chip.svg" width="52" height="52" alt="Altium Designer" title="Altium Designer"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/autodesk/0696D7" width="52" height="52" alt="Autodesk Eagle" title="Autodesk Eagle"/>
+</p>
+
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/cat-ides.svg" width="100%" alt="IDEs & ambientes"/>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="52" height="52" alt="VS Code" title="VS Code"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/platformio/F5822A" width="52" height="52" alt="PlatformIO" title="PlatformIO"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="52" height="52" alt="Arduino IDE" title="Arduino IDE"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/icone-chip.svg" width="52" height="52" alt="MPLAB IDE" title="MPLAB IDE"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/stmicroelectronics/3CB4E6" width="52" height="52" alt="STM32CubeIDE" title="STM32CubeIDE"/>
+</p>
+
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/cat-plataformas.svg" width="100%" alt="Plataformas & hardware"/>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="52" height="52" alt="Arduino" title="Arduino"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/espressif/E7352C" width="52" height="52" alt="ESP32" title="ESP32"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/stmicroelectronics/3CB4E6" width="52" height="52" alt="STM32" title="STM32"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" width="52" height="52" alt="Raspberry Pi" title="Raspberry Pi"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/icone-chip.svg" width="52" height="52" alt="Microchip PIC" title="Microchip PIC"/>
+</p>
+
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/cat-linguagens.svg" width="100%" alt="Linguagens"/>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="52" height="52" alt="C" title="C"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="52" height="52" alt="C++" title="C++"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="52" height="52" alt="Python" title="Python"/>
+</p>
+
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/cat-ferramentas.svg" width="100%" alt="Ferramentas & SO"/>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="52" height="52" alt="Git" title="Git"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/8CCBF2" width="52" height="52" alt="GitHub" title="GitHub"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="52" height="52" alt="Windows" title="Windows"/>
 </p>
 
 <br/>

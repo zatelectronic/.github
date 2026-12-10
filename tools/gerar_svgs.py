@@ -545,6 +545,38 @@ def filosofia(p):
     return svg(alt, "\n".join(o), DEFS_BASE)
 
 
+# Categorias da seção Tecnologias (mesmos nomes do site zatelectronic.com.br)
+CATEGORIAS = [
+    ("cat-hardware", "\u26A1", "DESIGN DE HARDWARE"),
+    ("cat-ides", "\U0001F5A5\uFE0F", "IDES & AMBIENTES"),
+    ("cat-plataformas", "\U0001F4BB", "PLATAFORMAS & HARDWARE"),
+    ("cat-linguagens", "\U0001F4DD", "LINGUAGENS"),
+    ("cat-ferramentas", "\U0001F6E0\uFE0F", "FERRAMENTAS & SO"),
+]
+
+
+def categoria(emoji, nome, k=0):
+    """Subtítulo centralizado: emoji + nome em ciano mono, com trilhas animadas dos dois lados."""
+    alt = 46
+    larg_txt = 34 + len(nome) * 13.4
+    x0, x1 = L/2 - larg_txt/2 - 4, L/2 + larg_txt/2 + 4
+    o = []
+    # trilhas laterais com pad (motivo da marca)
+    o.append(f'<path d="M150 {alt/2} H{x0-14}" stroke="{N700}" stroke-width="2"/>')
+    o.append(f'<path d="M{x1+14} {alt/2} H{L-150}" stroke="{N700}" stroke-width="2"/>')
+    o.append(f'<circle cx="150" cy="{alt/2}" r="5" fill="none" stroke="{CIANO}" stroke-width="2.5"/>')
+    o.append(f'<circle cx="{L-150}" cy="{alt/2}" r="5" fill="none" stroke="{CIANO}" stroke-width="2.5"/>')
+    for xa, xb in ((x0-14, 156), (x1+14, L-156)):
+        o.append(f'<circle r="3" cx="{xa}" cy="{alt/2}" fill="{CIANO}"><animate attributeName="cx" values="{xa};{xb}" '
+                 f'dur="2.4s" begin="{k*0.3}s" repeatCount="indefinite"/>'
+                 f'<animate attributeName="opacity" values="1;0" dur="2.4s" begin="{k*0.3}s" repeatCount="indefinite"/></circle>')
+    o.append(t(x0 + 4, alt/2 + 7, emoji, 18, BRANCO, fonte="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif"))
+    larg_nome = len(nome) * 13.4 - 4
+    o.append(t(x0 + 36, alt/2 + 6, nome, 17, CIANO, "bold", fonte=MONO,
+               extra=f'textLength="{larg_nome:.0f}" lengthAdjust="spacingAndGlyphs"'))
+    return svg(alt, "\n".join(o), DEFS_BASE)
+
+
 def icone_chip():
     """Ícone genérico (chip) para ferramentas sem ícone público colorido."""
     s = f'<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">'
@@ -568,6 +600,8 @@ def main():
     arquivos = {"header.svg": header(p), "sobre.svg": sobre(p), "cards.svg": cards(p),
                 "contato.svg": contato(p), "footer.svg": footer(p)}
     arquivos["icone-chip.svg"] = icone_chip()
+    for k, (arq, emo, nome_cat) in enumerate(CATEGORIAS):
+        arquivos[f"{arq}.svg"] = categoria(emo, nome_cat, k)
     if p["bloco_zat"]:
         arquivos["zat.svg"] = bloco_zat(p)
     if "experiencia" in p:
