@@ -577,6 +577,27 @@ def categoria(emoji, nome, k=0):
     return svg(alt, "\n".join(o), DEFS_BASE)
 
 
+# Ícones das ferramentas que não têm ícone público colorido (Simple Icons/Devicon)
+ICONES_TEXTO = [
+    ("icone-mplab", "MPLAB", "#EE2223", "#9E1215"),  # MPLAB IDE (vermelho Microchip)
+    ("icone-pic", "PIC", "#EE2223", "#9E1215"),      # Microchip PIC
+]
+
+
+def icone_texto(sigla, cor, cor_esc):
+    """Ícone 64x64: quadrado arredondado na cor da marca, sigla e trilha com pad."""
+    tam = 26 if len(sigla) <= 2 else (20 if len(sigla) <= 3 else 13)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">'
+            f'<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{cor}"/>'
+            f'<stop offset="1" stop-color="{cor_esc}"/></linearGradient></defs>'
+            f'<rect x="2" y="2" width="60" height="60" rx="14" fill="url(#g)"/>'
+            f'<path d="M10 50 H22 L28 44" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="2.5" fill="none" stroke-linecap="round"/>'
+            f'<circle cx="31" cy="41" r="3.2" fill="none" stroke="#FFFFFF" stroke-opacity=".8" stroke-width="2"/>'
+            f'<text x="32" y="{34 if len(sigla) <= 3 else 33}" font-family="Arial,Helvetica,sans-serif" font-size="{tam}" '
+            f'font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="{0.5 if len(sigla) > 3 else 0}">{sigla}</text>'
+            f'</svg>\n')
+
+
 def icone_chip():
     """Ícone genérico (chip) para ferramentas sem ícone público colorido."""
     s = f'<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">'
@@ -600,6 +621,13 @@ def main():
     arquivos = {"header.svg": header(p), "sobre.svg": sobre(p), "cards.svg": cards(p),
                 "contato.svg": contato(p), "footer.svg": footer(p)}
     arquivos["icone-chip.svg"] = icone_chip()
+    # Altium Designer: ícone oficial do Simple Icons v11 (CC0), colorido com a cor da marca
+    alt_svg = LOGOS / "altiumdesigner.svg"
+    if alt_svg.exists():
+        arquivos["icone-altium.svg"] = alt_svg.read_text(encoding="utf-8").replace(
+            "<svg ", '<svg width="64" height="64" fill="#A5915F" ', 1).strip() + "\n"
+    for arq, sigla, cor, cor_esc in ICONES_TEXTO:
+        arquivos[f"{arq}.svg"] = icone_texto(sigla, cor, cor_esc)
     for k, (arq, emo, nome_cat) in enumerate(CATEGORIAS):
         arquivos[f"{arq}.svg"] = categoria(emo, nome_cat, k)
     if p["bloco_zat"]:
