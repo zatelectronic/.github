@@ -1,26 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="190" viewBox="0 0 900 190">
-<rect x="1.0" y="1" width="211.0" height="188" rx="12" fill="#032B5E" stroke="#1C5FA8" stroke-width="2"/>
-<rect x="20.0" y="22" width="60" height="32" rx="6" fill="#00A2FF"/>
-<text x="50.0" y="44" font-family="'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif" font-size="15" font-weight="bold" fill="#032B5E" text-anchor="middle" letter-spacing="1">PCB</text>
-<text x="20.0" y="92" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Projeto de PCB</text>
-<text x="20.0" y="124" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">Esquemático, layout</text>
-<text x="20.0" y="148" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">e stackup em KiCad</text>
-<rect x="230.0" y="1" width="211.0" height="188" rx="12" fill="#032B5E" stroke="#1C5FA8" stroke-width="2"/>
-<rect x="249.0" y="22" width="60" height="32" rx="6" fill="#00A2FF"/>
-<text x="279.0" y="44" font-family="'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif" font-size="15" font-weight="bold" fill="#032B5E" text-anchor="middle" letter-spacing="1">FW</text>
-<text x="249.0" y="92" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Firmware</text>
-<text x="249.0" y="124" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">ESP32, STM32, PIC,</text>
-<text x="249.0" y="148" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">Arduino e RP2040</text>
-<rect x="459.0" y="1" width="211.0" height="188" rx="12" fill="#032B5E" stroke="#1C5FA8" stroke-width="2"/>
-<rect x="478.0" y="22" width="60" height="32" rx="6" fill="#00A2FF"/>
-<text x="508.0" y="44" font-family="'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif" font-size="15" font-weight="bold" fill="#032B5E" text-anchor="middle" letter-spacing="1">IoT</text>
-<text x="478.0" y="92" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0">IoT &amp; Automação</text>
-<text x="478.0" y="124" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">Wi-Fi, BLE, MQTT,</text>
-<text x="478.0" y="148" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">OTA e dashboards</text>
-<rect x="688.0" y="1" width="211.0" height="188" rx="12" fill="#032B5E" stroke="#1C5FA8" stroke-width="2"/>
-<rect x="707.0" y="22" width="60" height="32" rx="6" fill="#00A2FF"/>
-<text x="737.0" y="44" font-family="'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif" font-size="15" font-weight="bold" fill="#032B5E" text-anchor="middle" letter-spacing="1">LAB</text>
-<text x="707.0" y="92" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Protótipo &amp; Testes</text>
-<text x="707.0" y="124" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">Montagem, depuração</text>
-<text x="707.0" y="148" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#8CCBF2" text-anchor="start" letter-spacing="0">e validação em bancada</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+<defs>
+<linearGradient id="gFundo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#021C40"/><stop offset="1" stop-color="#032B5E"/></linearGradient>
+<linearGradient id="gCard" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#0B4386"/><stop offset="1" stop-color="#032B5E"/></linearGradient>
+<linearGradient id="gLinha" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#00A2FF"/><stop offset="1" stop-color="#00A2FF" stop-opacity="0"/></linearGradient>
+<radialGradient id="gBrilho"><stop offset="0" stop-color="#00A2FF" stop-opacity=".55"/>
+  <stop offset="1" stop-color="#00A2FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="898" height="228" rx="16" fill="url(#gFundo)" stroke="#1C5FA8" stroke-width="2"/>
+<rect x="18.0" y="18" width="204.0" height="194" rx="12" fill="url(#gCard)" stroke="#1C5FA8" stroke-width="1.5"/>
+<rect x="32.0" y="18" width="40" height="3" rx="1.5" fill="#00A2FF"><animate attributeName="width" values="40;176;40" dur="5s" begin="0.0s" repeatCount="indefinite"/></rect>
+<rect x="98.0" y="60" width="44" height="44" rx="6" stroke="#00A2FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M98.0 70 H86.0 M142.0 70 H154.0 M108.0 60 V48 M108.0 104 V116" stroke="#00A2FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M98.0 82 H86.0 M142.0 82 H154.0 M120.0 60 V48 M120.0 104 V116" stroke="#00A2FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M98.0 94 H86.0 M142.0 94 H154.0 M132.0 60 V48 M132.0 104 V116" stroke="#00A2FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="120.0" cy="82" r="7" fill="#00A2FF"><animate attributeName="opacity" values=".3;1;.3" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="120.0" y="148" font-family="'Arial Narrow','Liberation Sans Narrow','Roboto Condensed',Arial,sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5" >PROJETO DE PCB</text>
+<rect x="106.0" y="157" width="28" height="3" rx="1.5" fill="#00A2FF"/>
+<text x="120.0" y="180" font-family="Arial,'Liberation Sans',Helvetica,sans-serif" font-size="12.5" font-weight="normal" fill="#8CCBF2" text-anchor="middle" letter-spacing="0" >Esquemático, layout</text>
+<text x="120.0" y="198" font-family="Arial,'Liberation Sans',Helvetica,sans-serif" font-size="12.5" font-weight="normal" fill="#8CCBF2" text-anchor="middle" letter-spacing="0" >e stackup em KiCad</text>
+<rect x="238.0" y="18" width="204.0" height="194" rx="12" fill="url(#gCard)" stroke="#1C5FA8" stroke-width="1.5"/>
+<rect x="252.0" y="18" width="40" height="3" rx="1.5" fill="#00A2FF"><animate attributeName="width" values="40;176;40" dur="5s" begin="0.6s" repeatCount="indefinite"/></rect>
+<path d="M326.0 64 L308.0 82 L326.0 100 M354.0 64 L372.0 82 L354.0 100" stroke="#00A2FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M346.0 58 L334.0 106" stroke="#00A2FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="376.0" y="94" width="10" height="3" fill="#00A2FF"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="340.0" y="148" font-family="'Arial Narrow','Liberation Sans Narrow','Roboto Condensed',Arial,sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5" >FIRMWARE</text>
+<rect x="326.0" y="157" width="28" height="3" rx="1.5" fill="#00A2FF"/>
+<text x="340.0" y="180" font-family="Arial,'Liberation Sans',Helvetica,sans-serif" font-size="12.5" font-weight="normal" fill="#8CCBF2" text-anchor="middle" letter-spacing="0" >ESP32, STM32, PIC,</text>
+<text x="340.0" y="198" font-family="Arial,'Liberation Sans',Helvetica,sans-serif" font-size="12.5" font-weight="normal" fill="#8CCBF2" text-anchor="middle" letter-spacing="0" >Arduino e RP2040</text>
+<rect x="458.0" y="18" width="204.0" height="194" rx="12" fill="url(#gCard)" stroke="#1C5FA8" stroke-width="1.5"/>
+<rect x="472.0" y="18" width="40" height="3" rx="1.5" fill="#00A2FF"><animate attributeName="width" values="40;176;40" dur="5s" begin="1.2s" repeatCount="indefinite"/></rect>
+<circle cx="560.0" cy="102" r="5" fill="#00A2FF"/><path d="M549.5 92.76 A14 14 0 0 1 570.5 92.76" stroke="#00A2FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="opacity" values="0.15;1;0.15" dur="1.8s" begin="0.0s" repeatCount="indefinite"/></path><path d="M540.5 84.84 A26 26 0 0 1 579.5 84.84" stroke="#00A2FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="opacity" values="0.15;1;0.15" dur="1.8s" begin="0.3s" repeatCount="indefinite"/></path><path d="M531.5 76.92 A38 38 0 0 1 588.5 76.92" stroke="#00A2FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="opacity" values="0.15;1;0.15" dur="1.8s" begin="0.6s" repeatCount="indefinite"/></path>
+<text x="560.0" y="148" font-family="'Arial Narrow','Liberation Sans Narrow','Roboto Condensed',Arial,sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5" >IoT &amp; AUTOMAÇÃO</text>
+<rect x="546.0" y="157" width="28" height="3" rx="1.5" fill="#00A2FF"/>
+<text x="560.0" y="180" font-family="Arial,'Liberation Sans',Helvetica,sans-serif" font-size="12.5" font-weight="normal" fill="#8CCBF2" text-anchor="middle" letter-spacing="0" >Wi-Fi, BLE, MQTT,</text>
+<text x="560.0" y="198" font-family="Arial,'Liberation Sans',Helvetica,sans-serif" font-size="12.5" font-weight="normal" fill="#8CCBF2" text-anchor="middle" letter-spacing="0" >OTA e dashboards</text>
+<rect x="678.0" y="18" width="204.0" height="194" rx="12" fill="url(#gCard)" stroke="#1C5FA8" stroke-width="1.5"/>
+<rect x="692.0" y="18" width="40" height="3" rx="1.5" fill="#00A2FF"><animate attributeName="width" values="40;176;40" dur="5s" begin="1.7999999999999998s" repeatCount="indefinite"/></rect>
+<rect x="746.0" y="58" width="68" height="48" rx="6" stroke="#00A2FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M754.0 82 Q763.0 64 771.0 82 T789.0 82 T806.0 82" stroke="#00A2FF" stroke-width="2.5" fill="none" stroke-dasharray="80" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="0;80;0;0" dur="2.4s" repeatCount="indefinite"/></path>
+<text x="780.0" y="148" font-family="'Arial Narrow','Liberation Sans Narrow','Roboto Condensed',Arial,sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5" >PROTÓTIPO &amp; TESTES</text>
+<rect x="766.0" y="157" width="28" height="3" rx="1.5" fill="#00A2FF"/>
+<text x="780.0" y="180" font-family="Arial,'Liberation Sans',Helvetica,sans-serif" font-size="12.5" font-weight="normal" fill="#8CCBF2" text-anchor="middle" letter-spacing="0" >Montagem, depuração</text>
+<text x="780.0" y="198" font-family="Arial,'Liberation Sans',Helvetica,sans-serif" font-size="12.5" font-weight="normal" fill="#8CCBF2" text-anchor="middle" letter-spacing="0" >e validação em bancada</text>
 </svg>

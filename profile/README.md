@@ -1,46 +1,37 @@
 <!-- ==============================================================
      README de perfil — github.com/zatelectronic (organização)
      ZAT ELECTRONIC · Kenneth Pereira Aguiar Tecnologia
-     Paleta Oficial ZAT v1.0 · tema ZAT Navy
-     Imagens SVG geradas por tools/gerar_svgs.py org (não editar à mão)
+     Paleta Oficial ZAT v1.0 · tema ZAT Navy · SVGs animados
+     Imagens geradas por tools/gerar_svgs.py org (não editar à mão)
      ============================================================== -->
 
 <div align="center">
 
-<a href="https://zatelectronic.github.io"><img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/header.svg" width="100%" alt="ZAT ELECTRONIC — Hardware, Firmware, IoT e Automação — Do esquemático ao firmware, damos vida à placa"/></a>
+<a href="https://zatelectronic.github.io"><img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/header.svg" width="100%" alt="ZAT ELECTRONIC — Hardware, Firmware, IoT e Automação — Do esquemático ao firmware"/></a>
 
 <br/><br/>
 
-<a href="https://zatelectronic.github.io"><img src="https://img.shields.io/badge/SITE-ZATELECTRONIC.GITHUB.IO-0B4386?style=for-the-badge&logo=githubpages&logoColor=00A2FF&labelColor=021C40" alt="SITE-ZATELECTRONIC.GITHUB.IO"/></a>
-<a href="mailto:contato@zatelectronic.com.br"><img src="https://img.shields.io/badge/E--MAIL-CONTATO-0B4386?style=for-the-badge&logo=gmail&logoColor=00A2FF&labelColor=021C40" alt="E--MAIL-CONTATO"/></a>
-<a href="https://wa.me/5511968882001"><img src="https://img.shields.io/badge/WHATSAPP-CONTATO-0B4386?style=for-the-badge&logo=whatsapp&logoColor=00A2FF&labelColor=021C40" alt="WHATSAPP-CONTATO"/></a>
+<a href="https://zatelectronic.github.io"><img src="https://img.shields.io/badge/SITE-ZATELECTRONIC.GITHUB.IO-0B4386?style=for-the-badge&logo=githubpages&logoColor=00A2FF&labelColor=021C40" alt="Site: zatelectronic.github.io"/></a>
+<a href="mailto:contato@zatelectronic.com.br"><img src="https://img.shields.io/badge/E--MAIL-contato%40zatelectronic.com.br-0B4386?style=for-the-badge&logo=gmail&logoColor=00A2FF&labelColor=021C40" alt="E-mail: contato@zatelectronic.com.br"/></a>
+<a href="https://wa.me/5511968882001"><img src="https://img.shields.io/badge/WHATSAPP-CONTATO-0B4386?style=for-the-badge&logo=whatsapp&logoColor=00A2FF&labelColor=021C40" alt="WhatsApp"/></a>
 
 </div>
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-sobre-escuro.svg"/>
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-sobre.svg" width="100%" alt="01 · Sobre a ZAT ELECTRONIC"/>
-</picture>
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-sobre.svg" width="100%" alt="01 · Sobre a ZAT ELECTRONIC"/>
 
-<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/sobre.svg" width="100%" alt="A ZAT ELECTRONIC desenvolve soluções completas em eletrônica: projeto de placas de circuito impresso, firmware embarcado e integração entre hardware e software, da ideia ao protótipo testado. Atuamos com IoT, automação, instrumentação e IA aplicada à engenharia, e mantemos projetos open source de placas, shields, módulos e firmware."/>
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/sobre.svg" width="100%" alt="A ZAT ELECTRONIC desenvolve soluções completas em eletrônica: projeto de PCB, firmware embarcado e integração entre hardware e software, da ideia ao protótipo testado. Mantém projetos open source de placas, shields, módulos e firmware."/>
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-servicos-escuro.svg"/>
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-servicos.svg" width="100%" alt="02 · Serviços"/>
-</picture>
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-servicos.svg" width="100%" alt="02 · Serviços"/>
 
-<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/cards.svg" width="100%" alt="Projeto de PCB, firmware embarcado, IoT e automação, prototipagem e testes"/>
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/cards.svg" width="100%" alt="Projeto de PCB, firmware, IoT e automação, protótipo e testes"/>
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-projetos-escuro.svg"/>
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-projetos.svg" width="100%" alt="03 · Projetos open source"/>
-</picture>
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-projetos.svg" width="100%" alt="03 · Projetos open source"/>
 
 ### 🧩 Placas de desenvolvimento
 
@@ -96,10 +87,7 @@
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-placas-escuro.svg"/>
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-placas.svg" width="100%" alt="04 · Nossas placas"/>
-</picture>
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-placas.svg" width="100%" alt="04 · Nossas placas"/>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/1.jpeg" width="200" alt="Placa 1"/>
@@ -110,10 +98,7 @@
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-tecnologias-escuro.svg"/>
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-tecnologias.svg" width="100%" alt="05 · Tecnologias"/>
-</picture>
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-tecnologias.svg" width="100%" alt="05 · Tecnologias"/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/KiCad-0B4386?style=for-the-badge&logo=kicad&logoColor=00A2FF"/>
@@ -136,40 +121,24 @@
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-contato-escuro.svg"/>
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-contato.svg" width="100%" alt="06 · Contato"/>
-</picture>
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-contato.svg" width="100%" alt="06 · Contato"/>
+
+<a href="mailto:contato@zatelectronic.com.br"><img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/contato.svg" width="100%" alt="Tem um projeto em mente? PCB, firmware e IoT sob medida — contato@zatelectronic.com.br"/></a>
 
 <div align="center">
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/logo-escura.png"/>
-  <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/logo-clara.png" width="300" alt="Logo ZAT ELECTRONIC"/>
-</picture>
-
-<br/><br/>
-
-<a href="https://zatelectronic.github.io"><img src="https://img.shields.io/badge/SITE-ZATELECTRONIC.GITHUB.IO-0B4386?style=for-the-badge&logo=githubpages&logoColor=00A2FF&labelColor=021C40" alt="SITE-ZATELECTRONIC.GITHUB.IO"/></a>
-<a href="mailto:contato@zatelectronic.com.br"><img src="https://img.shields.io/badge/E--MAIL-contato%40zatelectronic.com.br-0B4386?style=for-the-badge&logo=gmail&logoColor=00A2FF&labelColor=021C40" alt="E--MAIL-contato%40zatelectronic.com.br"/></a>
-<br/>
-<a href="https://www.instagram.com/zatelectronic/"><img src="https://img.shields.io/badge/INSTAGRAM-@ZATELECTRONIC-0B4386?style=for-the-badge&logo=instagram&logoColor=00A2FF&labelColor=021C40" alt="INSTAGRAM-@ZATELECTRONIC"/></a>
-<a href="https://www.youtube.com/@kennethzat"><img src="https://img.shields.io/badge/YOUTUBE-@KENNETHZAT-0B4386?style=for-the-badge&logo=youtube&logoColor=00A2FF&labelColor=021C40" alt="YOUTUBE-@KENNETHZAT"/></a>
-<a href="https://github.com/KENNETHZAT"><img src="https://img.shields.io/badge/FUNDADOR-KENNETH%20ZAT-0B4386?style=for-the-badge&logo=github&logoColor=00A2FF&labelColor=021C40" alt="FUNDADOR-KENNETH%20ZAT"/></a>
-<a href="https://wa.me/5511968882001"><img src="https://img.shields.io/badge/WHATSAPP-CONTATO-0B4386?style=for-the-badge&logo=whatsapp&logoColor=00A2FF&labelColor=021C40" alt="WHATSAPP-CONTATO"/></a>
+<a href="https://www.instagram.com/zatelectronic/"><img src="https://img.shields.io/badge/INSTAGRAM-@ZATELECTRONIC-0B4386?style=for-the-badge&logo=instagram&logoColor=00A2FF&labelColor=021C40" alt="Instagram: @zatelectronic"/></a>
+<a href="https://www.youtube.com/@kennethzat"><img src="https://img.shields.io/badge/YOUTUBE-@KENNETHZAT-0B4386?style=for-the-badge&logo=youtube&logoColor=00A2FF&labelColor=021C40" alt="YouTube: @kennethzat"/></a>
+<a href="https://github.com/KENNETHZAT"><img src="https://img.shields.io/badge/FUNDADOR-KENNETH%20ZAT-0B4386?style=for-the-badge&logo=github&logoColor=00A2FF&labelColor=021C40" alt="Fundador: Kenneth Zat"/></a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/zatelectronic&query=$.followers&style=for-the-badge&labelColor=021C40&color=0B4386&label=Seguidores&logo=github&logoColor=00A2FF"/>
-<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/zatelectronic&query=$.public_repos&style=for-the-badge&labelColor=021C40&color=0B4386&label=Reposit%C3%B3rios&logo=github&logoColor=00A2FF"/>
-<img src="https://komarev.com/ghpvc/?username=zatelectronic&style=for-the-badge&color=0B4386&label=Visualiza%C3%A7%C3%B5es"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/zatelectronic&query=$.followers&style=for-the-badge&labelColor=021C40&color=0B4386&label=Seguidores&logo=github&logoColor=00A2FF" alt="Seguidores"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/zatelectronic&query=$.public_repos&style=for-the-badge&labelColor=021C40&color=0B4386&label=Reposit%C3%B3rios&logo=github&logoColor=00A2FF" alt="Repositórios"/>
+<img src="https://komarev.com/ghpvc/?username=zatelectronic&style=for-the-badge&color=0B4386&label=Visualiza%C3%A7%C3%B5es" alt="Visualizações"/>
 
 </div>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/footer.svg" width="100%" alt="ZAT ELECTRONIC — Kenneth Pereira Aguiar Tecnologia — contato@zatelectronic.com.br"/>
-
-<p align="center"><sub>⭐ Gostou de algum projeto? Deixe uma estrela · 🤝 Aberto a parcerias em hardware, PCB e firmware</sub></p>
+<img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/footer.svg" width="100%" alt="ZAT ELECTRONIC — Kenneth Pereira Aguiar Tecnologia — Osasco/SP"/>

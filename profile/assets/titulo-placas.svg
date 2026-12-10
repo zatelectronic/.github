@@ -1,8 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="64" viewBox="0 0 900 64">
-<rect x="0" y="10" width="48" height="36" rx="8" fill="#00A2FF"/>
-<text x="24" y="35" font-family="'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif" font-size="18" font-weight="bold" fill="#032B5E" text-anchor="middle" letter-spacing="0">04</text>
-<text x="62" y="37" font-family="'Arial Narrow', 'Liberation Sans Narrow', Arial, sans-serif" font-size="24" font-weight="bold" fill="#032B5E" text-anchor="start" letter-spacing="2">NOSSAS PLACAS</text>
-<rect x="0" y="56" width="900" height="3" rx="1.5" fill="#1C5FA8"/>
-<rect x="0" y="56" width="140" height="3" rx="1.5" fill="#00A2FF"/>
-<circle cx="892" cy="57.5" r="6" fill="#032B5E" stroke="#00A2FF" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="66" viewBox="0 0 900 66">
+<defs>
+<linearGradient id="gFundo" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#021C40"/><stop offset="1" stop-color="#032B5E"/></linearGradient>
+<linearGradient id="gCard" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#0B4386"/><stop offset="1" stop-color="#032B5E"/></linearGradient>
+<linearGradient id="gLinha" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#00A2FF"/><stop offset="1" stop-color="#00A2FF" stop-opacity="0"/></linearGradient>
+<radialGradient id="gBrilho"><stop offset="0" stop-color="#00A2FF" stop-opacity=".55"/>
+  <stop offset="1" stop-color="#00A2FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="898" height="64" rx="12" fill="#021C40" stroke="#1C5FA8" stroke-width="2"/>
+<rect x="16" y="15" width="50" height="36" rx="8" fill="#00A2FF"/>
+<text x="41" y="40" font-family="'Arial Narrow','Liberation Sans Narrow','Roboto Condensed',Arial,sans-serif" font-size="19" font-weight="bold" fill="#032B5E" text-anchor="middle" letter-spacing="0" >04</text>
+<text x="82" y="42" font-family="'Arial Narrow','Liberation Sans Narrow','Roboto Condensed',Arial,sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="start" letter-spacing="2" >NOSSAS PLACAS</text>
+<path d="M560 33 H860" stroke="#1C5FA8" stroke-width="2"/>
+<circle cx="868" cy="33" r="6" fill="#021C40" stroke="#00A2FF" stroke-width="3"/>
+<rect x="560" y="31" width="60" height="4" rx="2" fill="url(#gLinha)"><animate attributeName="x" values="560;800;560" dur="5s" repeatCount="indefinite"/></rect>
 </svg>
