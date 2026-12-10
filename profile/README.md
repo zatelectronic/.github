@@ -100,24 +100,37 @@
 
 <img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/titulo-tecnologias.svg" width="100%" alt="05 · Tecnologias"/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/KiCad-0B4386?style=for-the-badge&logo=kicad&logoColor=00A2FF"/>
-  <img src="https://img.shields.io/badge/Altium_Designer-0B4386?style=for-the-badge&logo=altiumdesigner&logoColor=00A2FF"/>
-  <img src="https://img.shields.io/badge/Autodesk_Eagle-0B4386?style=for-the-badge&logo=autodesk&logoColor=00A2FF"/>
-  <br/>
-  <img src="https://img.shields.io/badge/ESP32-0B4386?style=for-the-badge&logo=espressif&logoColor=00A2FF"/>
-  <img src="https://img.shields.io/badge/STM32-0B4386?style=for-the-badge&logo=stmicroelectronics&logoColor=00A2FF"/>
-  <img src="https://img.shields.io/badge/Arduino-0B4386?style=for-the-badge&logo=arduino&logoColor=00A2FF"/>
-  <img src="https://img.shields.io/badge/Raspberry_Pi-0B4386?style=for-the-badge&logo=raspberrypi&logoColor=00A2FF"/>
-  <img src="https://img.shields.io/badge/Microchip_PIC-0B4386?style=for-the-badge&logo=microchip&logoColor=00A2FF"/>
-  <br/>
-  <img src="https://img.shields.io/badge/C-0B4386?style=for-the-badge&logo=c&logoColor=00A2FF"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-0B4386?style=for-the-badge&logo=cplusplus&logoColor=00A2FF"/>
-  <img src="https://img.shields.io/badge/Python-0B4386?style=for-the-badge&logo=python&logoColor=00A2FF"/>
-  <img src="https://img.shields.io/badge/PlatformIO-0B4386?style=for-the-badge&logo=platformio&logoColor=00A2FF"/>
-  <img src="https://img.shields.io/badge/VS_Code-0B4386?style=for-the-badge&logo=visualstudiocode&logoColor=00A2FF"/>
-  <img src="https://img.shields.io/badge/Git-0B4386?style=for-the-badge&logo=git&logoColor=00A2FF"/>
-</p>
+<div align="center">
+<table>
+  <tr><td colspan="5" align="center"><b>⚡ Design de hardware</b></td></tr>
+  <tr>
+    <td align="center" width="120"><img src="https://cdn.simpleicons.org/kicad/314CB0" width="44" height="44" alt="KiCad"/><br/><sub><b>KiCad</b></sub></td>
+    <td align="center" width="120"><img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/icone-chip.svg" width="44" height="44" alt="Altium Designer"/><br/><sub><b>Altium Designer</b></sub></td>
+    <td align="center" width="120"><img src="https://cdn.simpleicons.org/autodesk/0696D7" width="44" height="44" alt="Autodesk Eagle"/><br/><sub><b>Autodesk Eagle</b></sub></td>
+  </tr>
+  <tr><td colspan="5" align="center"><b>💻 Plataformas</b></td></tr>
+  <tr>
+    <td align="center" width="120"><img src="https://cdn.simpleicons.org/espressif/E7352C" width="44" height="44" alt="ESP32"/><br/><sub><b>ESP32</b></sub></td>
+    <td align="center" width="120"><img src="https://cdn.simpleicons.org/stmicroelectronics/3CB4E6" width="44" height="44" alt="STM32"/><br/><sub><b>STM32</b></sub></td>
+    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="44" height="44" alt="Arduino"/><br/><sub><b>Arduino</b></sub></td>
+    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" width="44" height="44" alt="Raspberry Pi"/><br/><sub><b>Raspberry Pi</b></sub></td>
+    <td align="center" width="120"><img src="https://raw.githubusercontent.com/zatelectronic/.github/main/profile/assets/icone-chip.svg" width="44" height="44" alt="Microchip PIC"/><br/><sub><b>Microchip PIC</b></sub></td>
+  </tr>
+  <tr><td colspan="5" align="center"><b>📝 Linguagens</b></td></tr>
+  <tr>
+    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="44" height="44" alt="C"/><br/><sub><b>C</b></sub></td>
+    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="44" height="44" alt="C++"/><br/><sub><b>C++</b></sub></td>
+    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" height="44" alt="Python"/><br/><sub><b>Python</b></sub></td>
+  </tr>
+  <tr><td colspan="5" align="center"><b>🛠️ Ferramentas</b></td></tr>
+  <tr>
+    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="44" height="44" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
+    <td align="center" width="120"><img src="https://cdn.simpleicons.org/platformio/F5822A" width="44" height="44" alt="PlatformIO"/><br/><sub><b>PlatformIO</b></sub></td>
+    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="44" height="44" alt="Git"/><br/><sub><b>Git</b></sub></td>
+    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="44" height="44" alt="Windows"/><br/><sub><b>Windows</b></sub></td>
+  </tr>
+</table>
+</div>
 
 <br/>
 

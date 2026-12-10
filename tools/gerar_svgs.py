@@ -74,11 +74,39 @@ PERFIS = {
         "titulos": [
             ("titulo-sobre", "01", "Sobre mim"),
             ("titulo-faco", "02", "O que eu faço"),
-            ("titulo-zat", "03", "ZAT ELECTRONIC"),
-            ("titulo-tecnologias", "04", "Tecnologias"),
-            ("titulo-atividade", "05", "Atividade"),
-            ("titulo-contato", "06", "Contato"),
+            ("titulo-experiencia", "03", "Experiência"),
+            ("titulo-formacao", "04", "Formação e bancada"),
+            ("titulo-zat", "05", "ZAT ELECTRONIC"),
+            ("titulo-tecnologias", "06", "Tecnologias"),
+            ("titulo-atividade", "07", "Atividade"),
+            ("titulo-contato", "08", "Contato"),
         ],
+        "experiencia": [
+            ("ENGENHEIRO DE DESENVOLVIMENTO DE HARDWARE", "MEGABRAS IND. ELETRÔNICA LTDA", "JUL 2026 — ATUAL", True,
+             ["Esquemáticos eletrônicos e layout de PCB",
+              "Microcontroladores PIC e Analog Devices · KiCad e Proteus",
+              "Testes funcionais e validação de protótipos"]),
+            ("ENGENHEIRO ELETRÔNICO", "ZAT ELECTRONIC", "JAN 2016 — ATUAL", True,
+             ["Esquemáticos e layout de PCB · ESP32, PIC e ATMEGA",
+              "Firmware embarcado em C/C++ e Python",
+              "Projetos open source para a comunidade maker"]),
+            ("ANALISTA DE PRODUÇÃO", "AUTOPASS S.A.", "AGO 2022 — JUN 2025", False,
+             ["Parametrizações e regras de negócio",
+              "Treinamento de clientes em hardware embarcado e leitor MIFARE",
+              "Jigas de teste e suporte à engenharia de hardware e firmware"]),
+            ("TÉCNICO ELETRÔNICO", "VIAÇÃO URUBUPUNGÁ LTDA", "MAI 2013 — ABR 2022", False,
+             ["Instalação de hardware embarcado e validadores MIFARE",
+              "Câmeras embarcadas, GPS, telemetria em rede CAN e Wi-Fi"]),
+        ],
+        "formacao": [
+            ("BACHARELADO EM ENGENHARIA ELÉTRICA", "ÊNFASE EM ELETRÔNICA", "UNIP — UNIVERSIDADE PAULISTA", "2017 — 2021 · CREA ATIVO"),
+            ("TÉCNICO EM ELETROELETRÔNICA", "", "ITB — INSTITUTO TÉCNICO DE BARUERI", "2010 — 2012"),
+        ],
+        "bancada": ["OSCILOSCÓPIO", "MULTÍMETRO", "FONTE DE BANCADA", "ANALISADOR LÓGICO",
+                    "CIRCUITOS DIGITAIS", "CIRCUITOS ANALÓGICOS", "Wi-Fi · ETHERNET · BLUETOOTH"],
+        "idiomas": "PORTUGUÊS NATIVO · INGLÊS TÉCNICO",
+        "filosofia": ["Não basta projetar o hardware.", "Precisa dar vida a ele.",
+                      "Do esquemático ao firmware — esse é o caminho."],
         "cta_titulo": "VAMOS CONVERSAR?",
         "cta_sub": "Projetos de hardware, PCB e firmware — do esquemático ao produto.",
         "cta_info": "CONTATO@ZATELECTRONIC.COM.BR",
@@ -439,6 +467,95 @@ def footer(p):
     return svg(alt, "\n".join(o), DEFS_BASE)
 
 
+
+def experiencia(p):
+    itens = p["experiencia"]
+    alt_item = [40 + 24*len(i[4]) + 22 for i in itens]
+    alt = 40 + sum(alt_item)
+    o = [fundo(alt)]
+    xl = 70
+    o.append(f'<rect x="{xl-1}" y="40" width="2" height="{alt-80}" fill="{N700}"/>')
+    o.append(f'<rect x="{xl-2}" y="40" width="4" height="60" rx="2" fill="url(#gLinhaV)">'
+             f'<animate attributeName="y" values="40;{alt-100};40" dur="8s" repeatCount="indefinite"/></rect>')
+    y = 40
+    for k, (cargo, empresa, periodo, atual, tops) in enumerate(itens):
+        cor = CIANO if atual else N600
+        o.append(f'<circle cx="{xl}" cy="{y+10}" r="11" fill="{N950}" stroke="{cor}" stroke-width="3"/>')
+        if atual:
+            o.append(f'<circle cx="{xl}" cy="{y+10}" r="11" fill="none" stroke="{CIANO}" stroke-width="2">'
+                     f'<animate attributeName="r" values="11;22" dur="2s" begin="{k*0.5}s" repeatCount="indefinite"/>'
+                     f'<animate attributeName="opacity" values=".8;0" dur="2s" begin="{k*0.5}s" repeatCount="indefinite"/></circle>')
+        o.append(f'<circle cx="{xl}" cy="{y+10}" r="4" fill="{cor}"/>')
+        x = 110
+        o.append(t(x, y+16, cargo, 18, BRANCO, "bold", fonte=ROTULO, esp=1))
+        o.append(t(x, y+40, empresa, 14, CIANO if atual else CIANO_CL, "bold", fonte=ROTULO, esp=1.5))
+        w = 18 + len(periodo)*7.6
+        o.append(f'<rect x="{L-40-w}" y="{y-4}" width="{w}" height="26" rx="13" fill="{CIANO if atual else "none"}" stroke="{CIANO if atual else N600}" stroke-width="1.5"/>')
+        o.append(t(L-40-w/2, y+14, periodo, 12, N900 if atual else CIANO_CL, "bold", "middle", ROTULO, 1))
+        for j, tp in enumerate(tops):
+            yy = y + 66 + j*24
+            o.append(f'<rect x="{x}" y="{yy-8}" width="6" height="6" fill="{CIANO}" transform="rotate(45 {x+3} {yy-5})"/>')
+            o.append(t(x+18, yy, tp, 14.5, BRANCO))
+        y += alt_item[k]
+    defs = DEFS_BASE + (f'<linearGradient id="gLinhaV" x1="0" y1="0" x2="0" y2="1">'
+                        f'<stop offset="0" stop-color="{CIANO}" stop-opacity="0"/><stop offset=".5" stop-color="{CIANO}"/>'
+                        f'<stop offset="1" stop-color="{CIANO}" stop-opacity="0"/></linearGradient>')
+    return svg(alt, "\n".join(o), defs)
+
+
+def formacao(p):
+    alt = 312
+    o = [fundo(alt)]
+    m, gap = 18, 16
+    w = (L - 2*m - gap) / 2
+    for i, (curso, enf, inst, per) in enumerate(p["formacao"]):
+        x = m + i*(w+gap)
+        o.append(f'<rect x="{x}" y="18" width="{w}" height="150" rx="12" fill="url(#gCard)" stroke="{N700}" stroke-width="1.5"/>')
+        # capelo
+        cx, cy = x+42, 62
+        o.append(f'<path d="M{cx-20} {cy} L{cx} {cy-10} L{cx+20} {cy} L{cx} {cy+10} Z" fill="{CIANO}"/>'
+                 f'<path d="M{cx-11} {cy+5} V{cy+14} Q{cx} {cy+20} {cx+11} {cy+14} V{cy+5}" fill="none" stroke="{CIANO}" stroke-width="3"/>'
+                 f'<path d="M{cx+18} {cy+1} V{cy+16}" stroke="{CIANO}" stroke-width="2"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></path>')
+        o.append(t(x+80, 58, curso, 15.5, BRANCO, "bold", fonte=ROTULO, esp=1))
+        if enf:
+            o.append(t(x+80, 78, enf, 12.5, CIANO, "bold", fonte=ROTULO, esp=1.5))
+        o.append(t(x+80, 118, inst, 13, CIANO_CL, "bold", fonte=ROTULO, esp=1))
+        o.append(t(x+80, 142, per, 12.5, CIANO_CL, fonte=TEXTO))
+    o.append(t(m, 204, "NA BANCADA", 13, CIANO, "bold", fonte=ROTULO, esp=3))
+    tx, ty = m, 220
+    for tag in p["bancada"]:
+        w2 = 20 + len(tag) * 8.2
+        if tx + w2 > L - m:
+            tx, ty = m, ty + 38
+        o.append(f'<rect x="{tx}" y="{ty}" width="{w2}" height="28" rx="14" fill="none" stroke="{CIANO}" stroke-width="1.5"/>')
+        o.append(t(tx + w2/2, ty+19, tag, 12, BRANCO, "bold", "middle", ROTULO, 1))
+        tx += w2 + 10
+    o.append(t(L-m, 204, "IDIOMAS: " + p["idiomas"], 12, CIANO_CL, "bold", "end", ROTULO, 1.5))
+    return svg(alt, "\n".join(o), DEFS_BASE)
+
+
+def filosofia(p):
+    alt = 160
+    o = [fundo(alt)]
+    o.append(t(52, 118, "\u201C", 110, CIANO, "bold", fonte="Georgia,serif", extra='opacity=".9"'))
+    for i, l in enumerate(p["filosofia"]):
+        o.append(t(140, 56 + i*30, l, 20 if i < 2 else 18, BRANCO if i < 2 else CIANO, "bold", fonte=ROTULO, esp=1))
+    o.append(t(L-40, alt-24, "— KENNETH ZAT", 12, CIANO_CL, "bold", "end", ROTULO, 3))
+    o.append(trilha(L-1, 20, -1, 40))
+    return svg(alt, "\n".join(o), DEFS_BASE)
+
+
+def icone_chip():
+    """Ícone genérico (chip) para ferramentas sem ícone público colorido."""
+    s = f'<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">'
+    s += f'<rect x="12" y="12" width="24" height="24" rx="4" fill="{N800}" stroke="{CIANO}" stroke-width="2.5"/>'
+    for i in (17, 24, 31):
+        s += (f'<path d="M12 {i} H5 M36 {i} H43 M{i} 12 V5 M{i} 36 V43" stroke="{CIANO}" '
+              f'stroke-width="2.5" stroke-linecap="round"/>')
+    s += f'<circle cx="24" cy="24" r="4" fill="{CIANO}"/></svg>\n'
+    return s
+
+
 # ------------------------------------------------------------------------------
 def main():
     nome = sys.argv[1] if len(sys.argv) > 1 else ""
@@ -450,8 +567,13 @@ def main():
     saida.mkdir(parents=True, exist_ok=True)
     arquivos = {"header.svg": header(p), "sobre.svg": sobre(p), "cards.svg": cards(p),
                 "contato.svg": contato(p), "footer.svg": footer(p)}
+    arquivos["icone-chip.svg"] = icone_chip()
     if p["bloco_zat"]:
         arquivos["zat.svg"] = bloco_zat(p)
+    if "experiencia" in p:
+        arquivos["experiencia.svg"] = experiencia(p)
+        arquivos["formacao.svg"] = formacao(p)
+        arquivos["filosofia.svg"] = filosofia(p)
     for arq, num, txt in p["titulos"]:
         arquivos[f"{arq}.svg"] = titulo(num, txt)
     for arq, conteudo in arquivos.items():
